@@ -13,7 +13,7 @@ class Cliente:
 # FUNÇÃO PARA ACESSAR OS DADOS DE TODOS OS CLIENTES NO ARQUIVO GESTÃO CLIENTES.CSV.
 def salvar_clientes():
     print('\n== CADASTRAR CLIENTE ==')
-    novo_cliente = Cliente(
+    cadastrar = Cliente(
         nome=input('Digite seu nome: '),
         telefone=input('Digite seu telefone: '),
         email=input('Digite seu e-mail: ')
@@ -52,7 +52,7 @@ def excluir_cliente():
             case 2:
                 mostrar_dados_clientes()
             case 3:
-            break
+                exit()
             case _:
                 print('\nOpção inválida! Tente novamente..')
         input('\nPressione enter para continuar...')
