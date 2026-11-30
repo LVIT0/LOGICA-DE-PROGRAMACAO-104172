@@ -14,7 +14,7 @@ def mostrar_dados(nome, email, telefone):
         
 while True:
     menu()
-    escolha = input('Escolha: ')
+    escolha = input('\nEscolha: ')
     
     match escolha:
         case'1':
